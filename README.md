@@ -60,7 +60,7 @@ Customer churn is expensive: keeping an existing customer costs far less than ac
 | Precision (churn) | 0.61 |
 | Recall (churn) | 0.70 |
 | F1-score (churn) | 0.65 |
-| ROC-AUC | _add your Overall AUC here_ |
+| ROC-AUC | 0.8589 |
 
 **Confusion matrix**
 
